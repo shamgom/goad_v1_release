@@ -203,7 +203,7 @@ Zenodo. https://doi.org/10.5281/zenodo.17904742
 
 ## License
 
-[Specify your license here]
+This project is licensed under the MIT License. See the LICENSE file for details.
 
 ## Development
 
